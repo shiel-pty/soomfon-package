@@ -1,23 +1,12 @@
 #!/bin/sh
 set -e
 
-# Reload udev rules so the device is accessible without root
+# Reload udev so the device is accessible without root
 udevadm control --reload-rules 2>/dev/null || true
 udevadm trigger 2>/dev/null || true
 
-# Add current user to plugdev if running interactively
-if [ -n "$SUDO_USER" ]; then
-    usermod -aG plugdev "$SUDO_USER" || true
-    echo "NOTE: $SUDO_USER has been added to the 'plugdev' group."
-    echo "      Please log out and back in for this to take effect."
-fi
-
-# Reload systemd user units (for the current user if applicable)
-if command -v systemctl >/dev/null 2>&1; then
-    systemctl daemon-reload 2>/dev/null || true
-fi
-
 echo ""
 echo "Soomfon installed. Launch it from your applications menu or run: soomfon"
-echo "To start the background daemon at login:"
+echo ""
+echo "To start the background daemon automatically at login:"
 echo "  systemctl --user enable --now soomfon"
