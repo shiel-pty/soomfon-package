@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.deb
+.env
+
+# macOS app bundle (source reference only, not distributed)
+Stream\ Controller.app*
+
+# User config
+*.json
+
+# Logs
+*.log

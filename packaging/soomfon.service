@@ -1,0 +1,15 @@
+[Unit]
+Description=Soomfon Stream Controller daemon
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -m soomfon --daemon
+WorkingDirectory=%h
+Restart=on-failure
+RestartSec=5
+StandardOutput=append:/tmp/soomfon-daemon.log
+StandardError=append:/tmp/soomfon-daemon.log
+
+[Install]
+WantedBy=graphical-session.target

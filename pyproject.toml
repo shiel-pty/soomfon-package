@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "soomfon"
+version = "1.0.0"
+description = "Linux GTK4 GUI for Soomfon/Mirabox Stream Controller SE"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "pyusb",
+    "Pillow",
+    "evdev",
+]
+
+[project.scripts]
+soomfon = "soomfon.__main__:main_entry"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["soomfon*"]
+
+[tool.setuptools.package-data]
+soomfon = ["assets/media/*.png", "assets/media/*.svg"]

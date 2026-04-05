@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Soomfon
+GenericName=Stream Controller
+Comment=Configure your Soomfon / Mirabox USB stream controller
+Exec=soomfon
+Icon=input-gaming
+Categories=Utility;HardwareSettings;
+Keywords=macro;stream;deck;LCD;button;USB;
+StartupNotify=true

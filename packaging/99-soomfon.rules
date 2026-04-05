@@ -1,0 +1,4 @@
+# Soomfon / Mirabox Stream Controller SE
+# Allows members of the 'plugdev' group to access the device without root.
+SUBSYSTEM=="usb", ATTRS{idVendor}=="1500", ATTRS{idProduct}=="3001", GROUP="plugdev", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1500", ATTRS{idProduct}=="3001", GROUP="plugdev", MODE="0660", TAG+="uaccess"

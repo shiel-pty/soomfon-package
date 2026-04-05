@@ -1,0 +1,23 @@
+Package: soomfon
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.10),
+         python3-gi,
+         python3-gi-cairo,
+         python3-pil | python3-pillow,
+         python3-usb,
+         python3-evdev,
+         gir1.2-gtk-4.0,
+         gir1.2-adw-1,
+         gir1.2-rsvg-2.0
+Maintainer: shiel-pty <https://github.com/shiel-pty>
+Homepage: https://github.com/shiel-pty/soomfon-package
+Description: Linux GTK4 GUI for Soomfon/Mirabox Stream Controller SE
+ Configure the 6 LCD macro buttons, 3 physical buttons, and rotary knobs
+ on your Soomfon or Mirabox-family USB stream controller.
+ .
+ Features include multiple button pages, icon/image customisation,
+ app launcher, media controls, macros, system actions, and a background
+ daemon that keeps the device configured after closing the GUI.
